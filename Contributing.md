@@ -1,5 +1,3 @@
-# Contributing
-
 If you are looking to contribute to the site, file a new issue or work off of an existing entry. If you start work on the issue, leave a comment letting us know you've started work on it.
 
 Fork the repository into your profile and start your work there. Currently there is no environment setup for the site, since it's just static content. Just clone your repository to your computer and open `index.html` in your web browser.
