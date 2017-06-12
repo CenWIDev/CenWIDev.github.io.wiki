@@ -1,1 +1,0 @@
-Keep it civil -- i.e. don’t be a jerk
